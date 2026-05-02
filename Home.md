@@ -1,0 +1,3 @@
+Welcome to the clisbot wiki!
+Bạn thử cái này kết nối telegram xem nhé, ổn định hơn Claude channel, hỗ trợ gửi attachment, vừa làm trợ lý như openclaw, vừa code vi vu [https://github.com/longbkit/clisbot](https://github.com/longbkit/clisbot?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExSGJrT0VtT1RoWkdDemtHbnNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR4491h2c_kBGjX0_AqUXcNPWN2hTq1xYtIXq1TEUKMpL_mRU4Rb_zblhY4qsw_aem_0pMyDvYuhsAkx_Dxv6_yZQ)
+Muốn xem chi tiết quá trình thì bật /streaming on, còn nếu ko cần thì /streaming off, bot vẫn nhắn tin progress chủ động.
